@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "TradPlusSigmobAdapter", targets: ["TradPlusSigmobAdapter"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git", exact: "15.20.1"),
+        .package(url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git", .upToNextMinor(from: "15.21.0")),
         .package(url: "https://github.com/sigmob-sdk/sigmob-common-ios-spm.git", exact: "1.13.7"),
     ],
     targets: [
@@ -51,8 +51,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPSigmobAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Sigmob/releases/download/15.20.1/TPSigmobAdapter-15.20.0.xcframework.zip",
-            checksum: "f5ae6bc34ab7d8849437ff4536f954651a0288982ce8e91fb3378bde9e0e98f3"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Sigmob/releases/download/15.21.0/TPSigmobAdapter-15.21.0.xcframework.zip",
+            checksum: "a5137cfecfa270cf7793d86470b9972a84194ed7707fca3ea50c4fcb31653a95"
         ),
         .binaryTarget(
             name: "WindSDK",
